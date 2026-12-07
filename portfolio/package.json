@@ -18,15 +18,15 @@
         "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,css,md,yaml}\""
     },
     "dependencies": {
-        "@directus/sdk": "^27.1.0",
+        "@directus/sdk": "^27.2.0",
         "@heroui/react": "^2.8.10",
         "@heroui/theme": "^2.4.26",
         "@tailwindcss/postcss": "^4.3.5",
         "@tailwindcss/typography": "^0.5.20",
         "framer-motion": "^14.14.0",
         "js-cookie": "^3.0.8",
-        "lucide-react": "^1.72.0",
-        "next": "^16.4.6",
+        "lucide-react": "^1.87.0",
+        "next": "^16.5.0",
         "next-themes": "^0.4.6",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -37,16 +37,16 @@
     "devDependencies": {
         "@eslint/eslintrc": "^3.3.7",
         "@types/js-cookie": "^3.0.6",
-        "@types/node": "^26.6.6",
-        "@types/react": "^19.3.0",
+        "@types/node": "^26.6.11",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@types/sanitize-html": "^2.16.2",
         "eslint": "^9.39.5",
-        "eslint-config-next": "^16.4.6",
-        "postcss": "^8.5.33",
-        "prettier": "3.10.1",
+        "eslint-config-next": "^16.5.0",
+        "postcss": "^8.5.34",
+        "prettier": "3.10.2",
         "prettier-plugin-tailwindcss": "^0.8.1",
         "typescript": "^6.0.3",
-        "vitest": "^5.1.0"
+        "vitest": "^5.1.2"
     }
 }
