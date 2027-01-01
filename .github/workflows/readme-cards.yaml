@@ -16,7 +16,7 @@ jobs:
     # languages (compact layout); the stats card gets there with 20 px lines (default 25).
     steps:
       - name: Top languages
-        uses: readme-tools/github-readme-stats-action@v2.1.0
+        uses: readme-tools/github-readme-stats-action@v2.1.1
         with:
           card: top-langs
           options: username=AlexandreDFM&layout=compact&theme=prussian&count_private=true&card_width=467
@@ -25,7 +25,7 @@ jobs:
           fail_on_error: "true"   # keep yesterday's card instead of an error card
 
       - name: Stats
-        uses: readme-tools/github-readme-stats-action@v2.1.0
+        uses: readme-tools/github-readme-stats-action@v2.1.1
         with:
           card: stats
           options: username=AlexandreDFM&show_icons=true&theme=prussian&count_private=true&card_width=467&line_height=20
